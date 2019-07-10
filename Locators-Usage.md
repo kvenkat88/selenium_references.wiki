@@ -1,1 +1,1 @@
-To move up and down to one or two level  - "//b[text()='Product 1']/../../p" - > to find the price-$200 inside the div and div have same class name and id for tracking
+To move up and down to one or two level  - **"//b[text()='Product 1']/../../p"** - > to find the price-$200 inside the div and div have same class name and id for tracking
